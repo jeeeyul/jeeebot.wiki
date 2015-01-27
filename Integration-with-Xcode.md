@@ -1,4 +1,4 @@
-*Jeeebot* can be integrated with Xcode gracefully. It can recognize inputs and output from Xcode build settings.
+**Jeeebot** can be integrated with Xcode gracefully. It can recognize inputs and output from Xcode build settings.
 
 [![Integration with XCode](images/integration.png)](images/integration.png)
 
