@@ -1,3 +1,5 @@
+*Jeeebot* can be integrated with Xcode gracefully. It can recognize inputs and output from Xcode build settings.
+
 ![Integration with XCode](images/integration.png)
 
 Generated header files should be required to compile other source files,
